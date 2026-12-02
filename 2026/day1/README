@@ -1,0 +1,16 @@
+# Day 1: Fortran
+
+I've never written any fortran before!
+
+Getting up to speed on how to read in the input data was way harder than I expected.
+I knew to be ready for some level of explicit handling of memory, but that wasn't nearly as troublesome as I expected.
+On the flipside, I wasn't anticipating how much I'd miss having a standard library.
+And mapping types or associative arrays! Even bash gives me those!
+
+The language really seems most comfortable when working in terms of arrays.
+I could have tried to build things out a bit more -- fortran does have the features for it -- but as I poked around, it didn't feel very fortran-y to do anything other than move data through arrays.
+In a way, it reminds me of awk. Once I embraced the awk-ish-ness, I was at home again, and then it was just a fun little counting puzzle to decide what the best way would be to count things.
+
+Maybe the most painful missing feature is the lack of exceptions *or* a dedicated result type.
+For a little puzzle like AoC, I still want to be able to call out invalid inputs to give myself guardrails.
+Absent exceptions or an error result, that didn't seem worth the effort.
