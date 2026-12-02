@@ -1,0 +1,19 @@
+# Day 2: C
+
+The last time I wrote C in any serious capacity was in college, so that was *mumblemumble* years ago.
+I've read it plenty, but writing it yourself is always very different.
+
+For this one, I'll try to turn back the clock a bit and not use the Internet much.
+I've pulled out my copy of the K&R book, second edition, and let's see how it goes!
+
+--
+
+This particular problem could be solved without holding a whole lot of state -- no counting, rearranging text, etc.
+So probably this is one of the more portable ones.
+
+I don't think it's just my prior exposure -- C is easy!
+All of the rules are pretty explicit and the flow of control is straightforward.
+
+The one thing that's notable is that `gcc` will spit a lot of junk at you if you make a syntactic mistake, which is a terrible debugging experience.
+Errors should tell you where the problem is or likely is.
+gcc compilation failures feel like you're looking inside the parser.
