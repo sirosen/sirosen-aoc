@@ -1,0 +1,38 @@
+# Day 3: Lua
+
+The puzzle difficulty is starting to climb, and it's noticeable.
+
+Lua seems to pack quite a few features into not-a-lot of space.
+To me, it feels like a small language (I mean this as a compliment).
+It has classes and whatnot, but it's not a very big language and I feel vaguely like using anything other than an array is somehow out of keeping with the spirit of things.
+There are a small set of primitives and you can build what you need.
+
+It also has some oddities, which make it feel like you can peer through the layers of abstraction to see the machine beneath.
+For example, strings have a suite of methods that are... gosh darn weird.
+If I were trying to select a suite of first-class primitives for strings, they would not be these.
+But amongst them, you can get the byte at any offset, whereas getting a substring slice is a *little* more difficult.
+I can't help but feel this as a reminder you that you may not really want to do "all that work" to get a string.
+
+For comparison, Python gets strings wrong (`list("abc")`), Rust probably gets them right but makes a lot of demands of you to *really understand* what you are doing (`.as_str()`?), and bash makes you swear a lot (`$'\n'`???).
+Lua... Lua feels like it's in the same overall place as Python: a lot of things are done right, and then you trip over things that break your feeling of immersion.
+
+However!
+However.
+This puzzle really made me feel the lack of a `continue` or `cycle` keyword for loops.
+I refuse to do this, which seems to be the standard advice:
+
+```lua
+for x in y do
+    if should_skip(x) then goto continue end
+    process(x)
+    ::continue::
+end
+```
+
+This is wrong. We do not live like this.
+
+As a frequently hailed champion of embedded languages, it makes some sense that I come away from Lua feeling that I could replace some bash scripts with it.
+It's tidy. Great for addition and some light array handling.
+
+But I don't think I could daily drive it -- the lack of easy printing of array contents alone makes the repl less usable than Python.
+I wish I liked this one more. Oh well. :')
