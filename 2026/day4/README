@@ -1,0 +1,18 @@
+# Day 4: Bash
+
+An absolute fantastic language for string manipulation, and a truly miserable one for arithmetic.
+
+By most people's standards, I have written a large, large amount of bash in my lifetime.
+And even so, I am constantly making mistakes about which contexts do or don't require `$` on variables, using `-ne` when I mean `!=` (and vice versa), and generally getting tripped up on trivia the entire time.
+
+I *love* this language, but in an unhealthy way: it definitely does not love me back.
+
+When everything works, it's great. When you make a mistake, you are in for a world of hurt.
+
+Some of the pecularities of the language make it, frankly, unsuitable for general use.
+Not being able to pass data structures like associative arrays around (without trickery) severely limits what you can do.
+Overall, it's surprisingly slow to execute, but it was never built for heavy computation anyway.
+I think some other languages (e.g., C) would have made it possible for me to get away with some of the clumsy solutions I tried, but with bash I was really forced to find the best solution -- anything else would not execute in reasonable time.
+
+I come back to my starting point: if your data is a string, it's a powerful language.
+If it's *anything* else, get out before it's too late.
